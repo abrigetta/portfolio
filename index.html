@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brigetta Antony Dhasan portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for a front-end developer working with React, TypeScript and Tailwind. One scrolling page with an intro, skills, work experience, selected projects and contact links. Clean minimal look with a single teal accent. Also known as a developer portfolio or personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: single calm column, wide margins, thin rules between sections, one teal accent */
+:root{
+  --bg:#fbfbfa; --surface:#ffffff; --ink:#1b1f1e; --muted:#5b6461; --line:#e3e6e4; --accent:#0f6e5f; --accent-ink:#ffffff; --chip:#eef4f2;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; --body:"Public Sans","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121615;--surface:#181d1c;--ink:#e9eeec;--muted:#9aa5a1;--line:#2a312f;--accent:#4fc3ad;--accent-ink:#0b1210;--chip:#1c2523;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121615;--surface:#181d1c;--ink:#e9eeec;--muted:#9aa5a1;--line:#2a312f;--accent:#4fc3ad;--accent-ink:#0b1210;--chip:#1c2523;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0 0 1em;max-width:65ch}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}
+.top nav a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+.top nav a:hover{color:var(--accent)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Brigetta Antony Dhasan</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<style>
+.hero{padding:64px 0 48px}
+.hero .kicker{color:var(--accent);font-weight:600;font-size:.95rem;margin-bottom:14px}
+.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
+.hero p.lead{font-size:1.15rem;color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;text-decoration:none;font-size:.97rem;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:hover{filter:brightness(1.07)}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Front-end developer · Kitchener, Ontario</p>
+    <h1>I build clear, accessible web interfaces with React and TypeScript.</h1>
+    <p class="lead">I work where design and code meet: forms that validate well, components that get reused, and layouts that hold up on any screen. I'm looking for a remote front-end or UI development role.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my work</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<style>
+section.block{padding:44px 0;border-top:1px solid var(--line)}
+section.block h2{font-size:1.5rem;margin-bottom:20px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skills h3{font-size:.8rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;font-family:var(--body)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--chip);border-radius:999px;padding:4px 12px;font-size:.9rem}
+</style>
+<section class="block" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I'm a front-end developer with a Master of Engineering in Computer Science and more than two years of professional React and TypeScript experience. At Lerwiz Software Consulting I build part of an accounting platform, including a customizable invoice template builder with reusable components and validated forms.</p>
+    <p>Before that I built responsive websites at a web agency in India. I work in Figma and turn designs into polished, responsive interfaces, and I care about accessibility and clear interactions.</p>
+    <div class="skills" style="margin-top:28px">
+      <div><h3>Languages</h3><ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>HTML</li><li>CSS</li></ul></div>
+      <div><h3>Frameworks and libraries</h3><ul class="chips"><li>React</li><li>Redux</li><li>Zustand</li><li>TailwindCSS</li><li>react-hook-form</li><li>Zod</li><li>TipTap</li></ul></div>
+      <div><h3>Tools</h3><ul class="chips"><li>Figma</li><li>Git</li><li>Vite</li><li>MySQL</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .when{color:var(--muted);font-size:.92rem}
+.job h3{font-size:1.1rem;margin-bottom:2px}
+.job .where{color:var(--muted);margin-bottom:10px;font-size:.97rem}
+.job ul{margin:0;padding-left:1.15em}
+.job li{margin-bottom:6px;max-width:65ch}
+@media (max-width:620px){.job{grid-template-columns:1fr}}
+</style>
+<section class="block" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="when">Feb 2025 to present</div>
+      <div>
+        <h3>Software Developer</h3>
+        <div class="where">Lerwiz Software Consulting, Toronto · full-time, then contract from Feb 2026</div>
+        <ul>
+          <li>Built a customizable invoice template builder inside a large accounting platform with React, TypeScript and TailwindCSS.</li>
+          <li>Created reusable components for branding, column selection and rich-text editing with TipTap.</li>
+          <li>Added form handling and validation with react-hook-form and Zod.</li>
+          <li>Improved UX with responsive layouts, accessibility fixes and clearer interactions.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Jul 2016 to Mar 2018</div>
+      <div>
+        <h3>Front-End Developer</h3>
+        <div class="where">Aspro Technologies, Nagercoil, India</div>
+        <ul>
+          <li>Built responsive websites with HTML, CSS, PHP and Bootstrap that worked across modern browsers and mobile devices.</li>
+          <li>Created modular PHP templates and reusable CSS components for easier maintenance.</li>
+          <li>Refactored legacy PHP code and added dynamic content and form handling.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.card .stack{margin-top:auto;padding-top:8px;font-size:.85rem;color:var(--accent);font-weight:600}
+.tag{align-self:flex-start;font-size:.75rem;font-weight:600;background:var(--chip);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.card.feature{grid-column:1/-1;border-color:var(--accent)}
+</style>
+<section class="block" id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <div class="cards">
+      <article class="card feature">
+        <span class="tag">Case study in progress</span>
+        <h3>Invoice builder (public demo)</h3>
+        <p>A small invoice and quote template builder, designed in Figma and built in React and TypeScript. It uses the same ideas as my day-to-day work: configurable layouts, reusable components and schema-validated forms. Live demo, code and a short write-up will be added here.</p>
+        <div class="stack">React · TypeScript · TailwindCSS · react-hook-form · Zod · Figma</div>
+      </article>
+      <article class="card">
+        <h3>E-commerce product configurator</h3>
+        <p>Product option selection with saved choices and order summaries, backed by MySQL. Responsive layout that works across browsers.</p>
+        <div class="stack">JavaScript · MySQL · HTML · CSS</div>
+      </article>
+      <article class="card">
+        <h3>User registration and admin panel</h3>
+        <p>Email verification, password reset and role-based admin approval, with an admin panel for managing users and permissions.</p>
+        <div class="stack">PHP · jQuery · Bootstrap · MySQL</div>
+      </article>
+      <article class="card">
+        <h3>Multi-step survey form</h3>
+        <p>Conditional steps, client-side validation and progress saved in the browser so people can pick up where they left off.</p>
+        <div class="stack">HTML · CSS · JavaScript</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.contact-list span{color:var(--muted);display:inline-block;min-width:90px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+<section class="block" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I'm open to remote front-end and UI development roles in Canada and the US.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:abrigetta@gmail.com">abrigetta@gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/brigettaantonydhasan" rel="noopener">linkedin.com/in/brigettaantonydhasan</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">© Brigetta Antony Dhasan</div>
+</footer>
+</body>
+</html>
