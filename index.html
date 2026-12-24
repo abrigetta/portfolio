@@ -139,6 +139,7 @@ section.block h2{font-size:1.5rem;margin-bottom:20px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .card h3{font-size:1.1rem}
 .card p{margin:0;color:var(--muted);font-size:.97rem}
+.card .btn{margin-top:4px}
 .card .stack{margin-top:auto;padding-top:8px;font-size:.85rem;color:var(--accent);font-weight:600}
 .tag{align-self:flex-start;font-size:.75rem;font-weight:600;background:var(--chip);border-radius:999px;padding:2px 10px;color:var(--muted)}
 .card.feature{grid-column:1/-1;border-color:var(--accent)}
@@ -148,9 +149,10 @@ section.block h2{font-size:1.5rem;margin-bottom:20px}
     <h2>Selected projects</h2>
     <div class="cards">
       <article class="card feature">
-        <span class="tag">Case study in progress</span>
-        <h3>Invoice builder (public demo)</h3>
-        <p>A small invoice and quote template builder, designed in Figma and built in React and TypeScript. It uses the same ideas as my day-to-day work: configurable layouts, reusable components and schema-validated forms. Live demo, code and a short write-up will be added here.</p>
+        <span class="tag">Live demo</span>
+        <h3>Invoice builder</h3>
+        <p>A small invoice template builder I designed and built to show how I work. Choose from four templates, upload a logo, add line items, apply Canadian taxes by province (GST, HST, PST, QST), edit the terms and conditions footer, and download the invoice as a PDF or image. Forms are validated with a single Zod schema, and the preview updates as you type.</p>
+        <p><a class="btn primary" href="https://invoice-builder-khaki-delta.vercel.app" rel="noopener">Open the live demo</a></p>
         <div class="stack">React · TypeScript · TailwindCSS · react-hook-form · Zod · Figma</div>
       </article>
       <article class="card">
